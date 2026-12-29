@@ -1,0 +1,26 @@
+{
+  "name": "دەنگودەق - Deng u Deq",
+  "short_name": "دەنگودەق",
+  "description": "گۆڕینی دەنگی کوردی بۆ نووسین (سۆرانی و کرمانجی)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "dir": "rtl",
+  "lang": "ckb",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
